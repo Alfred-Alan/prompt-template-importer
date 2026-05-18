@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Template Importer"
+  short_description: "Build Studio template import JSON"
+  default_prompt: "Use $prompt-template-importer to convert these prompt sources into validated Studio import JSON."
